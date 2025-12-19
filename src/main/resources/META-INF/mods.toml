@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL=""
+
+[[mods]]
+modId="combatstyles"
+version="1.0.0"
+displayName="Combat Styles"
+description='''
+A combat styles mod for Epic Fight.
+Adds battle styles like Berserker, Assassin, and Guardian.
+Compatible with Epic Fight 20.14+
+'''
+authors="Naim"
+logoFile="combatstyles_logo.png"
+
+[[dependencies.combatstyles]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.combatstyles]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.combatstyles]]
+    modId="epicfight"
+    mandatory=true
+    versionRange="[20.14,)"
+    ordering="AFTER"
+    side="BOTH"

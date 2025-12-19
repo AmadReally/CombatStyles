@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "LLL",
+        "LEL",
+        "LLL"
+    ],
+    "key": {
+        "L": {
+            "item": "minecraft:lapis_lazuli"
+        },
+        "E": {
+            "item": "combatstyles:combat_essence"
+        }
+    },
+    "result": {
+        "item": "combatstyles:guardian_elixir",
+        "count": 1
+    }
+}
